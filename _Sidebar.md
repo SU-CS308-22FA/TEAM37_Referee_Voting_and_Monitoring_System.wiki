@@ -1,1 +1,0 @@
-Yunus Delipinar Sequence Diagrams
